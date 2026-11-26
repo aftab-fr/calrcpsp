@@ -62,3 +62,19 @@ references:
     start: 113256
     year: 2026
     doi: "10.1016/j.dib.2026.113256"
+preferred-citation:
+  type: article
+  title: "calrcpsp: calendar-aware resource-constrained project scheduling in Python"
+  authors:
+    - family-names: Uddin
+      given-names: Md Aftab
+    - family-names: Gaber
+      given-names: Jaafar
+    - family-names: Petitjean
+      given-names: Pierre
+    - family-names: Cortinovis
+      given-names: Francois
+  journal: SoftwareX
+  year: 2026
+  doi: "10.1016/j.softx.2026.103265"
+  url: "https://doi.org/10.1016/j.softx.2026.103265"
