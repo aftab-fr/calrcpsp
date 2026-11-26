@@ -474,13 +474,26 @@ CI runs the suite on Linux, macOS and Windows, on Python 3.10 to 3.13.
 
 ## Citing
 
-See [`CITATION.cff`](https://github.com/aftab-fr/calrcpsp/blob/main/CITATION.cff). Please also cite the dataset article above
-if you use the CA-RCPSP instances.
+If you use calrcpsp in your work, please cite the article:
 
-Each release is archived on Zenodo. Cite the version you used,
+> Uddin, M. A., Gaber, J., Petitjean, P., & Cortinovis, F. (2026). calrcpsp: calendar-aware resource-constrained project scheduling in Python. *SoftwareX*. https://doi.org/10.1016/j.softx.2026.103265
+
+```bibtex
+@article{uddin2026calrcpsp,
+  title   = {calrcpsp: calendar-aware resource-constrained project scheduling in {Python}},
+  author  = {Uddin, Md Aftab and Gaber, Jaafar and Petitjean, Pierre and Cortinovis, Fran{\c{c}}ois},
+  journal = {SoftwareX},
+  year    = {2026},
+  pages   = {103265},
+  doi     = {10.1016/j.softx.2026.103265}
+}
+```
+
+The same reference is in [`CITATION.cff`](https://github.com/aftab-fr/calrcpsp/blob/main/CITATION.cff). Please also cite the dataset article above if you use the CA-RCPSP instances.
+
+Each release is archived on Zenodo. To point to the exact software version, use
 [10.5281/zenodo.23698124](https://doi.org/10.5281/zenodo.23698124) for v1.1.2,
-or [10.5281/zenodo.23698123](https://doi.org/10.5281/zenodo.23698123) to point
-at whichever version is current.
+or [10.5281/zenodo.23698123](https://doi.org/10.5281/zenodo.23698123) for whichever version is current.
 
 ## Licence
 
